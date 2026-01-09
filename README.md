@@ -7,30 +7,40 @@
 [![Privacy Policy](https://img.shields.io/badge/Privacy-Policy-green?style=for-the-badge)](./PRIVACY.md)
 [![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)](./TERMS.md)
 
-Welcome to the official support repository for **Better Sidebar for Google AI Studio**.
+Welcome to the official support hub for **Better Sidebar for Google AI Studio**.
 
-While the source code for the extension is closed-source to ensure security and integrity, we believe in transparent communication and community support. This repository serves as the central hub for documentation, issue tracking, and feature requests.
+This repository serves as the central location for documentation, issue tracking, and feature requests. We are dedicated to transparent communication and continuous improvement.
 
 ## 🚀 Overview
 
-**Better Sidebar for Google AI Studio** is a powerful Chrome Extension designed to supercharge your experience with Google's generative AI platform. It adds a robust organizational layer on top of the existing AI Studio interface, giving you control over your prompts and conversations.
+**Better Sidebar for Google AI Studio** is a powerful Chrome Extension designed to supercharge your experience with Google's generative AI platform. It adds a robust organizational layer on top of the existing AI Studio interface, giving you full control over your prompts and conversations.
 
 ### Why use Better Sidebar?
 
-As you use Google AI Studio more, your list of prompts grows. Finding that one specific prompt from last week becomes a chore. Better Sidebar solves this by introducing **Folders**, **Tags**, and **Powerful Search**, all while keeping your data private and local.
+As you use Google AI Studio more, your list of prompts grows rapidly. Finding a specific context from last week can become a chore. Better Sidebar solves this by introducing **Folders**, **Tags**, and **Powerful Search**, transforming your history into an organized knowledge base—all while keeping your data private and local.
 
 ## ✨ Key Features
 
 | Feature | Description |
 | :--- | :--- |
 | 📂 **Folder Organization** | Drag and drop your conversations into nested folders to keep your workspace clean. |
-| 📊 **Timeline View** | visualize your work history with a "Today", "Yesterday", "Last Week" timeline. |
-| 🏷️ **Smart Tagging** | Create custom colored tags and assign them to conversations for easy filtering. |
-| 🔍 **Advanced Search** | Full-text search across all your conversation titles and messages. |
-| ⭐ **Favorites** | Pin your most important conversations and specific messages for quick access. |
-| 🔒 **Privacy First** | All your organizational data is stored locally in your browser using SQLite. **We do not see your data.** |
+| 📊 **Timeline View** | Visualize your work history with a "Today", "Yesterday", "Last Week" timeline. |
+| 🏷️ **Smart Tagging** | Create custom tags and assign them to conversations for easy filtering. |
+| 🔍 **Advanced Search** | Full-text search across all your conversation titles (Content search coming soon!). |
+| ⭐ **Favorites** | Pin your most important conversations for quick access. |
+| 🔒 **Privacy First** | All your organizational data is stored locally using SQLite. **We do not see your data.** |
 | 🌗 **Theme Sync** | Automatically syncs with AI Studio's light/dark mode for a seamless look. |
-| 💾 **Data Backup** | Export and Import your organizational data (SQL dump) to keep it safe or move it to another device. |
+| 💾 **Data Backup** | Export and Import your data (SQL dump) to keep it safe or move it to another device. |
+
+## 🚧 Roadmap
+
+We are constantly iterating to improve your workflow. Here is what we are working on:
+
+- [ ] **Full Content Search**: Index and retrieve conversations based on their actual content, not just titles.
+- [ ] **Multi-Platform Support**: Bring Better Sidebar to ChatGPT, Gemini, Claude, and more.
+- [ ] **Prompt Library**: Save and manage reusable system prompts and templates.
+- [ ] **Cloud Sync**: Optional secure synchronization for multi-device workflows.
+- [ ] **AI Auto-Tagging**: Automatically categorize and tag your chats using LLM analysis.
 
 ## 📥 Installation
 
@@ -104,4 +114,3 @@ For full details, please read our [Privacy Policy](./PRIVACY.md).
 ---
 
 *Note: This extension is an independent project and is not affiliated with, endorsed by, or sponsored by Google.*
-

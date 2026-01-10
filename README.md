@@ -1,7 +1,6 @@
 # Better Sidebar for Google AI Studio - Support & Documentation
 
-![Better Sidebar Banner](https://placeholder-for-banner-image.com/banner.png)
-<!-- Replace with actual banner image URL -->
+![Better Sidebar Banner](./assets/images/marquee.png)
 
 [![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Available-blue?style=for-the-badge&logo=google-chrome)](https://chrome.google.com/webstore/detail/your-extension-id)
 [![Privacy Policy](https://img.shields.io/badge/Privacy-Policy-green?style=for-the-badge)](./PRIVACY.md)
